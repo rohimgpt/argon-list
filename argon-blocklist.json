@@ -27,7 +27,8 @@
     "surveys.tapestryresearch.com",
     "eyesee-research.decipherinc.com",
     "nelsurveys.online",
-    "dimensions5.mercuryanalytics.com"
+    "dimensions5.mercuryanalytics.com",
+    "escalentsurvey.co"
   ],
   "keywords": [
     "lucid",
@@ -53,7 +54,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 129,
+  "version": 130,
   "license": {
     "enforce": true,
     "active": [

@@ -28,7 +28,8 @@
     "eyesee-research.decipherinc.com",
     "nelsurveys.online",
     "dimensions5.mercuryanalytics.com",
-    "escalentsurvey.co"
+    "escalentsurvey.co",
+    "surveys.simile.ai"
   ],
   "keywords": [
     "lucid",
@@ -54,7 +55,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 135,
+  "version": 136,
   "license": {
     "enforce": true,
     "active": [

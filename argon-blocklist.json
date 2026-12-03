@@ -56,7 +56,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 138,
+  "version": 139,
   "license": {
     "enforce": true,
     "active": [
@@ -198,5 +198,8 @@
       "id": "d0f08a85736b",
       "ts": 1796227701613
     }
+  ],
+  "words": [
+    "https://j1.intellisurvey.com"
   ]
 }

@@ -29,7 +29,8 @@
     "nelsurveys.online",
     "dimensions5.mercuryanalytics.com",
     "escalentsurvey.co",
-    "surveys.simile.ai"
+    "surveys.simile.ai",
+    "research.technomic.com"
   ],
   "keywords": [
     "lucid",
@@ -55,7 +56,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 137,
+  "version": 138,
   "license": {
     "enforce": true,
     "active": [

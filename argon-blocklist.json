@@ -31,7 +31,8 @@
     "escalentsurvey.co",
     "surveys.simile.ai",
     "research.technomic.com",
-    "euj2.isvy.com"
+    "euj2.isvy.com",
+    "surveys.ovationworldpanel.com"
   ],
   "keywords": [
     "lucid",
@@ -61,7 +62,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 152,
+  "version": 153,
   "license": {
     "enforce": true,
     "active": [

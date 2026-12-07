@@ -52,13 +52,14 @@
     "bully pulpit interactive",
     "longitude",
     "net-research.com/e/1335159::baseball",
-    "neuralbyt llc"
+    "neuralbyt llc",
+    "ovation worldwide holdings"
   ],
   "allow": [
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 149,
+  "version": 150,
   "license": {
     "enforce": true,
     "active": [

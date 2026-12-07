@@ -53,13 +53,14 @@
     "longitude",
     "net-research.com/e/1335159::baseball",
     "neuralbyt llc",
-    "ovation worldwide holdings"
+    "ovation worldwide holdings",
+    "ugam"
   ],
   "allow": [
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 150,
+  "version": 151,
   "license": {
     "enforce": true,
     "active": [

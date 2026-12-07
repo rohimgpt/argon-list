@@ -32,7 +32,8 @@
     "surveys.simile.ai",
     "research.technomic.com",
     "euj2.isvy.com",
-    "surveys.ovationworldpanel.com"
+    "surveys.ovationworldpanel.com",
+    "tolunaapac.decipherinc.com"
   ],
   "keywords": [
     "lucid",
@@ -62,7 +63,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 154,
+  "version": 155,
   "license": {
     "enforce": true,
     "active": [

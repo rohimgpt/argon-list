@@ -57,13 +57,14 @@
     "neuralbyt llc",
     "ovation worldwide holdings",
     "ugam",
-    "wizer"
+    "wizer",
+    "tolunaa"
   ],
   "allow": [
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 155,
+  "version": 156,
   "license": {
     "enforce": true,
     "active": [

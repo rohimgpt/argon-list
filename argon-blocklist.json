@@ -54,13 +54,14 @@
     "net-research.com/e/1335159::baseball",
     "neuralbyt llc",
     "ovation worldwide holdings",
-    "ugam"
+    "ugam",
+    "wizer"
   ],
   "allow": [
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 151,
+  "version": 152,
   "license": {
     "enforce": true,
     "active": [

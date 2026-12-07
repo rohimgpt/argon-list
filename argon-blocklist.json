@@ -51,13 +51,14 @@
     "acharya research",
     "bully pulpit interactive",
     "longitude",
-    "net-research.com/e/1335159::baseball"
+    "net-research.com/e/1335159::baseball",
+    "neuralbyt llc"
   ],
   "allow": [
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 148,
+  "version": 149,
   "license": {
     "enforce": true,
     "active": [

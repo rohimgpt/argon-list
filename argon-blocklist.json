@@ -63,13 +63,14 @@
     "wizer",
     "toluna",
     "ovationworldpanel",
-    "neuralbyt"
+    "neuralbyt",
+    "https://mcg.decipherinc.com/survey/selfserve/53b/g0e8/37f1a8c20c474be39915ef49c3a3e2ec#$"
   ],
   "allow": [
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 163,
+  "version": 164,
   "license": {
     "enforce": true,
     "active": [

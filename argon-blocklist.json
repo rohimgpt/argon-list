@@ -34,7 +34,8 @@
     "euj2.isvy.com",
     "surveys.ovationworldpanel.com",
     "surveys.neuralbyt.com",
-    "sentry.cloudresearch.com"
+    "sentry.cloudresearch.com",
+    "tegnainc.questionpro.com"
   ],
   "keywords": [
     "lucid",
@@ -67,7 +68,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 161,
+  "version": 162,
   "license": {
     "enforce": true,
     "active": [

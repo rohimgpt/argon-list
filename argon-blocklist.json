@@ -33,7 +33,8 @@
     "research.technomic.com",
     "euj2.isvy.com",
     "surveys.ovationworldpanel.com",
-    "surveys.neuralbyt.com"
+    "surveys.neuralbyt.com",
+    "sentry.cloudresearch.com"
   ],
   "keywords": [
     "lucid",
@@ -64,7 +65,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 158,
+  "version": 159,
   "license": {
     "enforce": true,
     "active": [

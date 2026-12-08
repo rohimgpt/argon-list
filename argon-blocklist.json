@@ -36,7 +36,8 @@
     "surveys.neuralbyt.com",
     "sentry.cloudresearch.com",
     "tegnainc.questionpro.com",
-    "brandmomentum.inkblotassessments.com"
+    "brandmomentum.inkblotassessments.com",
+    "questionpro.com"
   ],
   "keywords": [
     "lucid",
@@ -70,7 +71,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 164,
+  "version": 165,
   "license": {
     "enforce": true,
     "active": [

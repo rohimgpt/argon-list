@@ -60,13 +60,14 @@
     "ugam",
     "wizer",
     "toluna",
-    "ovationworldpanel"
+    "ovationworldpanel",
+    "neuralbyt"
   ],
   "allow": [
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 160,
+  "version": 161,
   "license": {
     "enforce": true,
     "active": [

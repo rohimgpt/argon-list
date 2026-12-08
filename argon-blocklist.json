@@ -35,7 +35,8 @@
     "surveys.ovationworldpanel.com",
     "surveys.neuralbyt.com",
     "sentry.cloudresearch.com",
-    "tegnainc.questionpro.com"
+    "tegnainc.questionpro.com",
+    "brandmomentum.inkblotassessments.com"
   ],
   "keywords": [
     "lucid",
@@ -68,7 +69,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 162,
+  "version": 163,
   "license": {
     "enforce": true,
     "active": [

@@ -59,13 +59,14 @@
     "ovation worldwide holdings",
     "ugam",
     "wizer",
-    "toluna"
+    "toluna",
+    "ovationworldpanel"
   ],
   "allow": [
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 159,
+  "version": 160,
   "license": {
     "enforce": true,
     "active": [

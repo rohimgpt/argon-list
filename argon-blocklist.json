@@ -37,7 +37,8 @@
     "sentry.cloudresearch.com",
     "tegnainc.questionpro.com",
     "brandmomentum.inkblotassessments.com",
-    "questionpro.com"
+    "questionpro.com",
+    "global-panel.questionpro.com"
   ],
   "keywords": [
     "lucid",
@@ -71,7 +72,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 165,
+  "version": 166,
   "license": {
     "enforce": true,
     "active": [

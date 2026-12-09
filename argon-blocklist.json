@@ -38,7 +38,8 @@
     "tegnainc.questionpro.com",
     "brandmomentum.inkblotassessments.com",
     "questionpro.com",
-    "global-panel.questionpro.com"
+    "global-panel.questionpro.com",
+    "ovationmr.intellisurvey.com"
   ],
   "keywords": [
     "lucid",
@@ -72,7 +73,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 166,
+  "version": 167,
   "license": {
     "enforce": true,
     "active": [

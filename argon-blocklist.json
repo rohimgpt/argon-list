@@ -40,7 +40,8 @@
     "questionpro.com",
     "global-panel.questionpro.com",
     "ovationmr.intellisurvey.com",
-    "survey.tolunastart.com"
+    "survey.tolunastart.com",
+    "conjointly.online"
   ],
   "keywords": [
     "lucid",
@@ -74,7 +75,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 175,
+  "version": 176,
   "license": {
     "enforce": true,
     "active": [

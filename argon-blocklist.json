@@ -66,7 +66,6 @@
     "ovation worldwide holdings",
     "ugam",
     "wizer",
-    "toluna",
     "ovationworldpanel",
     "neuralbyt",
     "https://mcg.decipherinc.com/survey/selfserve/53b/g0e8/37f1a8c20c474be39915ef49c3a3e2ec#$"
@@ -75,7 +74,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 177,
+  "version": 178,
   "license": {
     "enforce": true,
     "active": [

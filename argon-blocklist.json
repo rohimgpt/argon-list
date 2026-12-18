@@ -75,7 +75,7 @@
     "id::sm::95sn5fs",
     "id::sm::h35lmyk"
   ],
-  "version": 189,
+  "version": 190,
   "license": {
     "enforce": true,
     "active": [
@@ -237,7 +237,8 @@
     "id::decipher::53b/g0e8",
     "p::survey.alchemer.com/s3/9126676",
     "id::qualtrics::sv_bfrvdcofkz88jq6",
-    "id::qualtrics::sv_9houncj17kl2w0k"
+    "id::qualtrics::sv_9houncj17kl2w0k",
+    "lk::brandirresistibility.inkblotassessments.com/form/ydev0fpbyaixivbn"
   ],
   "unlocks": [
     {
